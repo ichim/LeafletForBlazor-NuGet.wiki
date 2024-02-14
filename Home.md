@@ -12,7 +12,7 @@ The control is developed in C#, JavaScript.
     <RealTimeMap @ref = "realTimeMap" Parameters = "@parameters" height="620px" width="620px"></RealTimeMap>
 
 ### Code Block
-'
+
     @code{
         RealTimeMap? realTimeMap;
         RealTimeMap.LoadParameters parameters = new RealTimeMap.LoadParameters()
