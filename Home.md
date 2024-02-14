@@ -4,3 +4,10 @@ This package provides a .NET control with map functionality. This control allows
 The control is developed in C#, JavaScript.
 
 [nuget.org](https://www.nuget.org/packages/LeafletForBlazor#readme-body-tab)
+
+## Code example
+
+### Blazor Page
+
+    <RealTimeMap @ref = "realTimeMap" Parameters = "@parameters" height="620px" width="620px"></RealTimeMap>
+
