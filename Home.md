@@ -7,19 +7,19 @@ Example code:
 
 Blazor page:
 
-> > <RealTimeMap @ref = "realTimeMap" Parameters = "@parameters" height="620px" width="620px"></RealTimeMap>
+` <RealTimeMap @ref = "realTimeMap" Parameters = "@parameters" height="620px" width="620px"></RealTimeMap>`
 
 Code page:
 
-> > @code{
-> >     RealTimeMap? realTimeMap;
-> >     RealTimeMap.LoadParameters parameters = new RealTimeMap.LoadParameters()
-> >         {
-> >             location = new RealTimeMap.Location()
-> >             {
-> >                 latitude = 50.87690368156244,
-> >                 longitude = 12.088728099814158
-> >             },
-> >             zoom_level = 6
-> >         };
-> >      }
+`@code{`
+    `RealTimeMap? realTimeMap;`
+    `RealTimeMap.LoadParameters parameters = new RealTimeMap.LoadParameters()`
+        `{`
+            `location = new RealTimeMap.Location()`
+            `{`
+                `latitude = 50.87690368156244,`
+                `longitude = 12.088728099814158`
+            `},`
+            `zoom_level = 6`
+        `};`
+`}`
