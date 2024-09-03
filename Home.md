@@ -22,6 +22,6 @@ The control is developed in C#, JavaScript.
                      latitude = 50.87690368156244,
                      longitude = 12.088728099814158
                 },
-                zoom_level = 6
+                zoomLevel = 6
             };
     }
